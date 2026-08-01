@@ -1,5 +1,21 @@
 # 🌸 BloomFX
+## 📸 Preview
 
+### Closed Flower
+
+![Closed Flower](assets/BloomFX-ClosedFlower.jpeg)
+
+### Bloomed Flower
+
+![Bloomed Flower](assets/BloomFX-OpenedFlower.jpeg)
+
+---
+
+## 🎥 Demo
+
+Download and watch the demo here:
+
+[▶️ BloomFX Demo Video](assets/BloomFX.mp4)
 <p align="center">
   <h3 align="center">Real-Time Procedural AR Flower Generation System</h3>
   <p align="center">
